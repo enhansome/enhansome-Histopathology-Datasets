@@ -445,7 +445,7 @@
             "open_issues": 7,
             "owner": "basveeling",
             "repo": "pcam",
-            "stars": 533,
+            "stars": 534,
             "topics": [
               "benchmark",
               "dataset",
@@ -618,7 +618,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T05:35:18.561Z",
+    "last_updated": "2026-11-29T04:41:57.857Z",
     "original_repository_info": {
       "archived": false,
       "description": "Ressources of histopathology datasets",
